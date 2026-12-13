@@ -1,0 +1,101 @@
+﻿product_key,name,category,price,quantity,reorder_level,supplier_key
+PRD0001,Wireless Mouse,Electronics,599.00,63,35,SUP008
+PRD0002,USB Keyboard,Electronics,899.00,33,25,SUP015
+PRD0003,USB-C Cable,Electronics,249.00,51,40,SUP002
+PRD0004,Bluetooth Speaker,Electronics,1499.00,115,12,SUP010
+PRD0005,Power Bank,Electronics,1299.00,125,15,SUP017
+PRD0006,Laptop Stand,Electronics,799.00,39,18,SUP004
+PRD0007,LED Bulb 9W,Home,99.00,11,50,SUP011
+PRD0008,Extension Board,Home,449.00,35,20,SUP019
+PRD0009,Desk Lamp,Home,699.00,57,15,SUP006
+PRD0010,Water Bottle,Kitchen,299.00,46,30,SUP013
+PRD0011,Lunch Box,Kitchen,399.00,149,20,SUP020
+PRD0012,Storage Container Set,Kitchen,549.00,83,15,SUP008
+PRD0013,Notebook A5,Stationery,65.00,101,60,SUP015
+PRD0014,Ball Pen Pack,Stationery,120.00,106,50,SUP002
+PRD0015,Highlighter Set,Stationery,180.00,86,25,SUP009
+PRD0016,Printer Paper Ream,Stationery,320.00,120,20,SUP017
+PRD0017,Sticky Notes,Stationery,75.00,143,30,SUP004
+PRD0018,File Folder,Stationery,45.00,121,40,SUP011
+PRD0019,Coffee 200g,Grocery,240.00,121,20,SUP018
+PRD0020,Tea 250g,Grocery,180.00,110,20,SUP006
+PRD0021,Rice 5kg,Grocery,390.00,117,15,SUP013
+PRD0022,Cooking Oil 1L,Grocery,155.00,101,25,SUP020
+PRD0023,Oats 1kg,Grocery,210.00,62,15,SUP007
+PRD0024,Pasta Pack,Grocery,85.00,78,30,SUP015
+PRD0025,Dishwashing Liquid,Household,145.00,2,25,SUP002
+PRD0026,Laundry Detergent,Household,299.00,37,18,SUP009
+PRD0027,Floor Cleaner,Household,165.00,107,20,SUP016
+PRD0028,Bath Towel,Personal Care,349.00,60,15,SUP004
+PRD0029,Shampoo 340ml,Personal Care,275.00,26,20,SUP011
+PRD0030,Hand Wash,Personal Care,99.00,11,25,SUP018
+PRD0031,Yoga Mat,Sports,799.00,114,10,SUP005
+PRD0032,Skipping Rope,Sports,249.00,17,15,SUP013
+PRD0033,Resistance Band,Sports,399.00,120,12,SUP020
+PRD0034,USB Flash Drive 64GB,Electronics,699.00,139,20,SUP007
+PRD0035,Headphones,Electronics,1199.00,115,15,SUP014
+PRD0036,Webcam,Electronics,1899.00,36,10,SUP002
+PRD0037,Pillow,Home,499.00,135,15,SUP009
+PRD0038,Bedsheet Double,Home,999.00,6,12,SUP016
+PRD0039,Wall Clock,Home,599.00,109,10,SUP003
+PRD0040,Ceramic Mug,Kitchen,199.00,6,25,SUP011
+PRD0041,Frying Pan,Kitchen,699.00,107,12,SUP018
+PRD0042,Cutlery Set,Kitchen,449.00,52,15,SUP005
+PRD0043,Marker Pen Pack,Stationery,160.00,95,25,SUP012
+PRD0044,Graph Notebook,Stationery,95.00,50,35,SUP020
+PRD0045,Calculator,Stationery,499.00,59,12,SUP007
+PRD0046,Almonds 250g,Grocery,280.00,9,15,SUP014
+PRD0047,Peanut Butter,Grocery,220.00,122,18,SUP001
+PRD0048,Honey 500g,Grocery,310.00,18,12,SUP009
+PRD0049,Garbage Bags Pack,Household,130.00,75,20,SUP016
+PRD0050,Microfiber Cloth Set,Household,199.00,10,20,SUP003
+PRD0051,Wireless Mouse - Variant 2,Electronics,566.18,39,35,SUP010
+PRD0052,USB Keyboard - Variant 2,Electronics,926.15,117,25,SUP018
+PRD0053,USB-C Cable - Variant 2,Electronics,273.61,141,40,SUP005
+PRD0054,Bluetooth Speaker - Variant 2,Electronics,1481.21,37,12,SUP012
+PRD0055,Power Bank - Variant 2,Electronics,1475.15,22,15,SUP019
+PRD0056,Laptop Stand - Variant 2,Electronics,868.74,139,18,SUP007
+PRD0057,LED Bulb 9W - Variant 2,Home,105.50,2,50,SUP014
+PRD0058,Extension Board - Variant 2,Home,491.21,49,20,SUP001
+PRD0059,Desk Lamp - Variant 2,Home,738.43,117,15,SUP008
+PRD0060,Water Bottle - Variant 2,Kitchen,331.24,137,30,SUP016
+PRD0061,Lunch Box - Variant 2,Kitchen,439.04,100,20,SUP003
+PRD0062,Storage Container Set - Variant 2,Kitchen,610.75,114,15,SUP010
+PRD0063,Notebook A5 - Variant 2,Stationery,75.70,150,60,SUP017
+PRD0064,Ball Pen Pack - Variant 2,Stationery,117.40,129,50,SUP005
+PRD0065,Highlighter Set - Variant 2,Stationery,189.28,118,25,SUP012
+PRD0066,Printer Paper Ream - Variant 2,Stationery,328.04,11,20,SUP019
+PRD0067,Sticky Notes - Variant 2,Stationery,81.42,71,30,SUP006
+PRD0068,File Folder - Variant 2,Stationery,50.60,55,40,SUP014
+PRD0069,Coffee 200g - Variant 2,Grocery,276.59,56,20,SUP001
+PRD0070,Tea 250g - Variant 2,Grocery,177.93,70,20,SUP008
+PRD0071,Rice 5kg - Variant 2,Grocery,429.40,139,15,SUP015
+PRD0072,Cooking Oil 1L - Variant 2,Grocery,148.56,43,25,SUP003
+PRD0073,Oats 1kg - Variant 2,Grocery,220.48,91,15,SUP010
+PRD0074,Pasta Pack - Variant 2,Grocery,89.83,68,30,SUP017
+PRD0075,Dishwashing Liquid - Variant 2,Household,136.12,83,25,SUP004
+PRD0076,Laundry Detergent - Variant 2,Household,346.10,53,18,SUP012
+PRD0077,Floor Cleaner - Variant 2,Household,156.54,5,20,SUP019
+PRD0078,Bath Towel - Variant 2,Personal Care,320.12,142,15,SUP006
+PRD0079,Shampoo 340ml - Variant 2,Personal Care,248.79,71,20,SUP013
+PRD0080,Hand Wash - Variant 2,Personal Care,100.52,95,25,SUP001
+PRD0081,Yoga Mat - Variant 2,Sports,833.91,43,10,SUP008
+PRD0082,Skipping Rope - Variant 2,Sports,236.70,91,15,SUP015
+PRD0083,Resistance Band - Variant 2,Sports,422.20,35,12,SUP002
+PRD0084,USB Flash Drive 64GB - Variant 2,Electronics,754.78,84,20,SUP010
+PRD0085,Headphones - Variant 2,Electronics,1203.37,3,15,SUP017
+PRD0086,Webcam - Variant 2,Electronics,2008.60,85,10,SUP004
+PRD0087,Pillow - Variant 2,Home,532.54,50,15,SUP011
+PRD0088,Bedsheet Double - Variant 2,Home,903.45,134,12,SUP019
+PRD0089,Wall Clock - Variant 2,Home,593.14,6,10,SUP006
+PRD0090,Ceramic Mug - Variant 2,Kitchen,231.33,106,25,SUP013
+PRD0091,Frying Pan - Variant 2,Kitchen,629.38,132,12,SUP020
+PRD0092,Cutlery Set - Variant 2,Kitchen,521.01,141,15,SUP008
+PRD0093,Marker Pen Pack - Variant 2,Stationery,150.66,87,25,SUP015
+PRD0094,Graph Notebook - Variant 2,Stationery,87.99,143,35,SUP002
+PRD0095,Calculator - Variant 2,Stationery,445.59,14,12,SUP009
+PRD0096,Almonds 250g - Variant 2,Grocery,315.23,4,15,SUP017
+PRD0097,Peanut Butter - Variant 2,Grocery,234.40,117,18,SUP004
+PRD0098,Honey 500g - Variant 2,Grocery,299.42,138,12,SUP011
+PRD0099,Garbage Bags Pack - Variant 2,Household,124.13,57,20,SUP018
+PRD0100,Microfiber Cloth Set - Variant 2,Household,186.09,150,20,SUP006
